@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Task 3 - Advanced Styling and JavaScript</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Task 3: Advanced Styling and JavaScript</h1>
+
+    <!-- IMAGE CAROUSEL -->
+    <div class="carousel">
+
+        <img id="carouselImage"
+        src="https://picsum.photos/id/1015/600/300">
+
+        <br>
+
+        <button onclick="prevImage()">
+            Previous
+        </button>
+
+        <button onclick="nextImage()">
+            Next
+        </button>
+
+    </div>
+
+    <hr>
+
+    <!-- FETCH API SECTION -->
+    <h2>Get a Random Joke</h2>
+
+    <button onclick="getJoke()">
+        Fetch Joke
+    </button>
+
+    <p id="jokeText">
+        Click the button to load a joke
+    </p>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
